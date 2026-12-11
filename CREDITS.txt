@@ -2,3 +2,13 @@ Top-down arcade racing game assets
 Author: GrafxKid
 Link: https://opengameart.org/content/top-down-arcade-racing-game
 License: CC0
+
+Press Start 2P (font)
+Author: The Press Start 2P Project Authors
+Link: https://fonts.google.com/specimen/Press+Start+2P
+License: SIL Open Font License 1.1
+
+Dizzy Racing (music)
+Author: Zane Little Music
+Link: https://opengameart.org/node/140078
+License: CC0
