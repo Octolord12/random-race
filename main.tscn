@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://4fdxfy2f4u36"]
+
+[node name="Label" type="Label" unique_id=766726682]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "TEST"
